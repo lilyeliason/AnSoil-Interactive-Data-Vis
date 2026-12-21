@@ -5,7 +5,7 @@ An interactive scrollytelling visualization exploring what machine learning can 
  
 Built as a final project for DSPX315 (Data Storytelling & Visualization), Brigham Young University, Spring 2026.
 
-View the full visualization at (https://lilyeliason.github.io/AnSoil-Interactive-Data-Vis/)
+View the full visualization at https://lilyeliason.github.io/AnSoil-Interactive-Data-Vis/
   
 ---
  
